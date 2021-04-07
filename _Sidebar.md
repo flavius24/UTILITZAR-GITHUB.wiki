@@ -1,3 +1,5 @@
 ![](https://rapidapi.com/blog/wp-content/uploads/2017/01/octocat.gif)
 
 * [PÁGINA INICIAL](https://github.com/flavius24/UTILITZAR-GITHUB/wiki)
+
+- COM S'UTILITZA
