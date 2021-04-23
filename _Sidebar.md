@@ -2,4 +2,4 @@
 
 * [PÁGINA INICIAL](https://github.com/flavius24/UTILITZAR-GITHUB/wiki)
 
-* [QUE ÉS GIT?](https://github.com/flavius24/UTILITZAR-GITHUB/wiki/QUE-%C3%89S%3F)
+* [QUE ÉS GIT?](https://github.com/flavius24/UTILITZAR-GITHUB/wiki/QUE-%C3%89S-GIT%3F)
