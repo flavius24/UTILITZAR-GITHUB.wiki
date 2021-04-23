@@ -1,4 +1,4 @@
-## Que ES Github?
+## Que ES Git?
 
 
 GitHub es un sistema de núvol on molts desenvoludaors poden compartir la seva informació.
