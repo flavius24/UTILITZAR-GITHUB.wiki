@@ -1,6 +1,13 @@
-QUE ÉS GITHUB?
+# QUE ÉS GITHUB?
 
+![](https://www.muycomputerpro.com/wp-content/uploads/2019/12/GitHub_en_China.jpg)
 
 ***
 
-GitHub és una companyia sense ànim de lucre que ofereix un servei de hosting de repositoris emmagatzemats en el núvol. Principalment, fa que sigui més fàcil per a les persones i equips utilitzar Git com la versió de control i col·laboració.
+* GitHub és una companyia sense ànim de lucre que ofereix un servei de hosting de repositoris emmagatzemats en el núvol. Principalment, fa que sigui més fàcil per a les persones i equips utilitzar Git com la versió de control i col·laboració.
+
+
+* Github permet que els desenvolupadors s'allotgin projectes creant repositoris de forma gratuïta. ... I no vols que la teva aplicació sigui de codi obert, la plataforma també té una versió de pagament per allotjar projectes de forma privada.
+
+
+***
