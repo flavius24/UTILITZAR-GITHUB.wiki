@@ -1,10 +1,9 @@
 ## Que ES Git?
 
 
-GitHub es un sistema de núvol on molts desenvoludaors poden compartir la seva informació.
-Ja siguin de programes
-Línies de codi
-Imatges
-Projectes acabats
-És un foro en general amb projectes y arxius de tot tipús. 
+
+
+***
+Git és un sistema de control de versions. Un sistema de control de versions ens pot servir per treballar en equip d'una manera molt més simple i òptima quan estem desenvolupant programari. ...
+
 
