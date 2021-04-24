@@ -10,4 +10,7 @@
 * Github permet que els desenvolupadors s'allotgin projectes creant repositoris de forma gratuïta. ... I si no vols que la teva aplicació sigui de codi obert, la plataforma també té una versió de pagament per allotjar projectes de forma privada.
 
 
+
+1. Es pot tot tipús de coses diferents, desde crear una wiki
+![](https://i.imgur.com/2Bo9xgJ.png)
 ***
