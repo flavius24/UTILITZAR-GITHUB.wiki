@@ -10,3 +10,6 @@
 
 2. Per la instalació hem registrarnos amb una conta.
 ![](https://i.imgur.com/fdKPYTb.png)
+
+3. Un cop ens hem registrat podem puijar o crear projectes
+![](https://i.imgur.com/2Bo9xgJ.png)
