@@ -12,5 +12,10 @@
 
 
 1. Es pot tot tipús de coses diferents, desde crear una wiki
+
 ![](https://i.imgur.com/m2W6tAV.png)
+
+2. Podem crear repositoris on podem afegir carpetes y arxius txt
+
+![](https://i.imgur.com/HLAaq4L.png)
 ***
