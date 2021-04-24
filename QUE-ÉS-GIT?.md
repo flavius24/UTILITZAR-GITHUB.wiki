@@ -15,4 +15,9 @@ Git és un sistema de control de versions. Un sistema de control de versions ens
 
 El significat de la sigla GIT és l'acrònim de Grup d'Investigacions Tecnològiques.
 
+
+Aqui podem veure un esquema explicant es sistema GIT
+
+![](https://miro.medium.com/max/500/0*HeEKExh4Z0nlev1m.png)
+
 ***
