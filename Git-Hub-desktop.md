@@ -5,5 +5,8 @@
 
 ***
 
-* Descarguem el programari en el enllaç.
+1. Descarguem el programari en el enllaç.
 ![](https://i.imgur.com/Z2NP0dJ.png) 
+
+2. Per la instalació hem registrarnos amb una conta.
+![](https://i.imgur.com/fdKPYTb.png)
