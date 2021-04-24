@@ -6,4 +6,4 @@
 ***
 
 * Descarguem el programari en el enllaç.
-![](https://imgur.com/Z2NP0dJ) 
+![](https://i.imgur.com/Z2NP0dJ.png) 
