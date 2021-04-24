@@ -12,5 +12,5 @@
 
 
 1. Es pot tot tipús de coses diferents, desde crear una wiki
-![](https://i.imgur.com/2Bo9xgJ.png)
+![](https://i.imgur.com/m2W6tAV.png)
 ***
